@@ -1,6 +1,6 @@
 # Business Calculator
 
-A Maven-based Java console application for basic business calculations.
+A Maven-based Java console application for business calculations.
 
 ## Run
 
